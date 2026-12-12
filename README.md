@@ -1,7 +1,9 @@
 # Ibtidaa Tech — SDG App
 
 Flutter + Firebase. One app, 17 UN Sustainable Development Goals.
-This is **zip #1: the shell + SDG 1 (No Poverty)**.
+All 17 goals are built: 282 tools, each opening a working screen
+(eligibility checkers, calculators, letter builders, safety guides).
+Full checklist in `STATUS.md`, release history in `CHANGELOG.md`.
 
 ---
 
@@ -9,23 +11,37 @@ This is **zip #1: the shell + SDG 1 (No Poverty)**.
 
 | Area | Status |
 |---|---|
-| Logo, app icon, favicons, PWA manifest | ✅ see `BRANDING.md` |
-| Responsive layout, 320dp phone → desktop | ✅ see `BRANDING.md` |
-| App shell, navigation, routing | ✅ working |
-| Light / dark / system theme | ✅ working, light is default |
-| 6 accent colours, 4 text sizes | ✅ working, user-selectable |
-| English + Hindi | ✅ working, switchable in Settings |
-| Home grid, 17 tiles, 6–17 greyed out | ✅ working |
-| Email + password sign-in | ✅ working |
-| Google sign-in | ✅ working |
-| Same-Gmail account merge | ✅ working |
-| Forgot password | ✅ working |
-| **SDG 1 — schemes directory** | ✅ working, 52 real schemes |
-| **SDG 4 — scholarship watchdog** | ✅ working, 24 scholarships, eligibility matcher |
+| App shell, routing, navigation, responsive 320dp phone → desktop | ✅ working |
+| Light / dark / system theme, 6 accent colours, 4 text sizes | ✅ working |
+| 14 interface languages, per-section language switch | ✅ working |
+| Email + password and Google sign-in, account merge, forgot password | ✅ working |
+| Admin / super-admin / master-admin roles, enforced by Firestore rules | ✅ working |
 | In-app notification feed + bell badge | ✅ working |
-| Admin dashboard | ✅ working (keys, notices, link verification) |
+| All 17 goal modules, 282 tools | ✅ working |
 | AI proxy (10 providers, failover) | ✅ code complete, needs deploying |
-| SDG 2, 3, 5 | 🚧 honest placeholders listing planned features |
+
+| Goal | Module |
+|---|---|
+| 1 | No Poverty — government schemes |
+| 2 | Zero Hunger — food-sharing safety check, food board |
+| 3 | Good Health — myths, free care, child vaccine tracker |
+| 4 | Quality Education — scholarships, free learning, quiz, literacy |
+| 5 | Gender Equality — EmpowHer + women's health |
+| 6 | Clean Water — is my water safe, free testing |
+| 7 | Affordable Energy — bill check, solar, gas subsidy |
+| 8 | Decent Work — job scams, MGNREGA, e-Shram |
+| 9 | Industry & Enterprise — which loan scheme, Udyam |
+| 10 | Reduced Inequalities — certificate finder, complaint router |
+| 11 | Sustainable Cities — street complaints, PM Awas checker |
+| 12 | Responsible Consumption — food label check |
+| 13 | Climate Action — heat illness check, crop-loss clock |
+| 14 | Life Below Water — fishing ban dates |
+| 15 | Life on Land — forest rights check |
+| 16 | Peace & Justice — RTI, police, legal aid |
+| 17 | Partnerships — user corrections, transparency |
+
+Content that still needs an expert check (health cards, helplines, legal
+summaries) is flagged unverified in the app and listed in `STATUS.md`.
 
 ---
 
